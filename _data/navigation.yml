@@ -1,4 +1,6 @@
-# Top navigation menu. Add entries here when the site has more than one page, e.g.
-#  - title: "CV"
-#    url: /cv/
+# Top navigation menu.
 main:
+  - title: "Publications"
+    url: /#publications
+  - title: "CV"
+    url: /cv/
